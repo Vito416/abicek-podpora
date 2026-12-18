@@ -30,3 +30,4 @@ details p{margin:.15rem 0 1rem}
 .contact a{font-size:clamp(.98rem,4vw,1.21rem)}
 footer{margin-top:3rem;padding-block:1.5rem 2rem;border-top:1px solid var(--line);font-size:.92rem}
 @media(max-width:35rem){header{display:block}.brand{justify-content:flex-start}.hero{margin-top:0}nav{margin-top:.6rem}section{padding-inline:.25rem}}
+.hero>*{position:relative;z-index:1}.hero:after{pointer-events:none}@media(max-width:35rem){.hero:after{right:-5rem;bottom:-6rem;opacity:.5}.hero p{max-width:100%}}
